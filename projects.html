@@ -3,101 +3,158 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projects by Md. Abdullah - Software and Web Development Projects">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="style.css">
-
     <link rel="icon" type="image/png" href="logos/logo8.png">
     <title>Projects | Abdullah</title>
+    <script src="app.js" defer></script>
+    <!-- Prevent Theme Flash (FOUC) -->
+    <script>
+        (function () {
+            try {
+                const savedTheme = localStorage.getItem('theme');
+                if (savedTheme === 'light' || savedTheme === 'dark') {
+                    document.documentElement.setAttribute('data-theme', savedTheme);
+                } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
+                    document.documentElement.setAttribute('data-theme', 'light');
+                } else {
+                    document.documentElement.setAttribute('data-theme', 'dark');
+                }
+            } catch (e) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
 </head>
 <body>
-    <header>
-        <a href="index.html" class="logo"><img src="logos/logo7.png" alt="" height="55px" width="160px"></a>
-        <!-- <a href="#" class="logo">Abdullah</a> -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
-        <nav>
-            <ul>
-                <a href="index.html"><i class="fa-solid fa-home"></i></a>
-                <a href="about.html"> <i class="fa-solid fa-user"></i> </a>
-                <a href="#" class="active"> <i class="fa-solid fa-briefcase"></i> </a>
-                <a href="contact.html"> <i class="fa-solid fa-envelope"></i> </a>
-            </ul>
-        </nav>
+    <header class="header">
+        <a href="index.html" class="logo" aria-label="Abdullah Portfolio Home">
+            <img src="logos/logo7.png" alt="Abdullah Logo" width="160" height="55">
+        </a>
+
+        <div class="header-nav-group">
+            <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+                <ul class="nav-list">
+                    <li>
+                        <a href="index.html" class="nav-link" aria-label="Home">
+                            <i class="fa-solid fa-house" aria-hidden="true"></i>
+                            <span class="nav-text">Home</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="about.html" class="nav-link" aria-label="About">
+                            <i class="fa-solid fa-user" aria-hidden="true"></i>
+                            <span class="nav-text">About</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="projects.html" class="nav-link active" aria-current="page" aria-label="Projects">
+                            <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+                            <span class="nav-text">Projects</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="contact.html" class="nav-link" aria-label="Contact">
+                            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                            <span class="nav-text">Contact</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="header-controls">
+                <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to light theme" title="Toggle theme">
+                    <i class="fa-solid fa-sun icon-sun" aria-hidden="true"></i>
+                    <i class="fa-solid fa-moon icon-moon" aria-hidden="true"></i>
+                </button>
+
+                <button type="button" class="mobile-nav-toggle" id="mobileNavToggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+                    <i class="fa-solid fa-bars icon-hamburger" aria-hidden="true"></i>
+                    <i class="fa-solid fa-xmark icon-close" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
     </header>
     
-<section id="projects" class="projects">
+    <main id="main-content">
+        <section id="projects" class="projects">
 
-    <div class="project-heading">
-        <h1>My Projects</h1>
-        <p>Here are some of the projects I've worked on:</p>
-    </div>
+            <div class="project-heading reveal">
+                <h1>My Projects</h1>
+                <p>Here are some of the projects I've worked on:</p>
+            </div>
 
-    <div class="project-row">
-        <div class="project-title">
-            <h1><span>Student Management System • JAVA</span></h1>
-        </div>
+            <article class="project-row reveal">
+                <div class="project-title">
+                    <h2><span>Student Management System • JAVA</span></h2>
+                </div>
 
-        <div class="project-content">
-            <p>A modular CLI-based application for managing student records, built using Java with file handling for persistent storage.</p>
-            <a href="https://github.com/AbdullahAhad40/StudentManagementSystem" target="_blank" class="project-btn">
-                View on GitHub <i class="fab fa-github fa-lg"></i>
-            </a>
-        </div>
+                <div class="project-content">
+                    <p>A modular CLI-based application for managing student records, built using Java with file handling for persistent storage.</p>
+                    <a href="https://github.com/AbdullahAhad40/StudentManagementSystem" target="_blank" rel="noopener noreferrer" class="project-btn" aria-label="View Student Management System Java repository on GitHub">
+                        View on GitHub <i class="fab fa-github fa-lg" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </article>
 
-    </div>
+            <article class="project-row reveal">
+                <div class="project-title">
+                    <h2><span>Online Shopping Management Database</span></h2>
+                </div>
 
-    <div class="project-row">
-        <div class="project-title">
-            <h1><span>Online Shopping Management Database</span></h1>
-        </div>
+                <div class="project-content">
+                    <p>A structured MySQL database system designed to manage products, customers, and transactions for an online shopping platform.</p>
+                    <a href="https://github.com/AbdullahAhad40/Online-Shopping-Management-System-Database" target="_blank" rel="noopener noreferrer" class="project-btn" aria-label="View Online Shopping Management Database repository on GitHub">
+                        View on GitHub <i class="fab fa-github fa-lg" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </article>
 
-        <div class="project-content">
-            <p>A structured MySQL database system designed to manage products, customers, and transactions for an online shopping platform.</p>
-            <a href="https://github.com/AbdullahAhad40/Online-Shopping-Management-System-Database" target="_blank" class="project-btn">
-                View on GitHub <i class="fab fa-github fa-lg"></i>
-            </a>
-        </div>
-    </div>
+            <article class="project-row reveal">
+                <div class="project-title">
+                    <h2><span>Basic Food Delivery System</span></h2>
+                </div>
 
-    <div class="project-row">
-        <div class="project-title">
-            <h1><span>Basic Food Delivery System</span></h1>
-        </div>
+                <div class="project-content">
+                    <p>A modular Java-based food inventory and delivery application developed using object-oriented programming principles as part of university coursework.</p>
+                    <a href="https://github.com/AbdullahAhad40/BasicFoodDeliverySystem" target="_blank" rel="noopener noreferrer" class="project-btn" aria-label="View Basic Food Delivery System repository on GitHub">
+                        View on GitHub <i class="fab fa-github fa-lg" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </article>
 
-        <div class="project-content">
-            <p>A modular Java-based food inventory and delivery application developed using object-oriented programming principles as part of university coursework.</p>
-            <a href="https://github.com/AbdullahAhad40/BasicFoodDeliverySystem" target="_blank" class="project-btn">
-                View on GitHub <i class="fab fa-github fa-lg"></i>
-            </a>
-        </div>
-    </div>
+            <article class="project-row reveal">
+                <div class="project-title">
+                    <h2><span>Non-sequential Digital Counter</span></h2>
+                </div>
 
-    <div class="project-row">
-        <div class="project-title">
-            <h1><span>Non-sequential Digital Counter</span></h1>
-        </div>
+                <div class="project-content">
+                    <p>A synchronous digital counter that bypasses standard binary progression in favor of a custom-sequenced numerical loop.</p>
+                    <a href="https://github.com/AbdullahAhad40/DigitalLogicProject" target="_blank" rel="noopener noreferrer" class="project-btn" aria-label="View Non-sequential Digital Counter repository on GitHub">
+                        View on GitHub <i class="fab fa-github fa-lg" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </article>
 
-        <div class="project-content">
-            <p>A synchronous digital counter that bypasses standard binary progression in favor of a custom-sequenced numerical loop.</p>
-            <a href="https://github.com/AbdullahAhad40/DigitalLogicProject" target="_blank" class="project-btn">
-                View on GitHub <i class="fab fa-github fa-lg"></i>
-            </a>
-        </div>
-    </div>
+            <article class="project-row reveal">
+                <div class="project-title">
+                    <h2><span>Student Management System • C</span></h2>
+                </div>
 
-    <div class="project-row">
-        <div class="project-title">
-            <h1><span>Student Management System • C</span></h1>
-        </div>
+                <div class="project-content">
+                    <p>A basic student management system built using C programming language featuring persistency through file handling.</p>
+                    <a href="https://github.com/AbdullahAhad40/StudentManagementSystem-C-" target="_blank" rel="noopener noreferrer" class="project-btn" aria-label="View Student Management System C repository on GitHub">
+                        View on GitHub <i class="fab fa-github fa-lg" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </article>
 
-        <div class="project-content">
-            <p>A basic student management system built using C programming language featuring persistency through file handling.</p>
-            <a href="https://github.com/AbdullahAhad40/StudentManagementSystem-C-" target="_blank" class="project-btn">
-                View on GitHub <i class="fab fa-github fa-lg"></i>
-            </a>
-        </div>
-    </div>
+        </section>
+    </main>
 
-</section>
     <footer>
         <p>&copy; 2026 Md. Abdullah. All rights reserved.</p>
     </footer>

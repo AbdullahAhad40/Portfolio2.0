@@ -3,60 +3,117 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Md. Abdullah - Connect via Email, WhatsApp, Instagram, Facebook, Discord, or GitHub">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="style.css">
-
     <link rel="icon" type="image/png" href="logos/logo8.png">
     <title>Contact | Abdullah</title>
+    <script src="app.js" defer></script>
+    <!-- Prevent Theme Flash (FOUC) -->
+    <script>
+        (function () {
+            try {
+                const savedTheme = localStorage.getItem('theme');
+                if (savedTheme === 'light' || savedTheme === 'dark') {
+                    document.documentElement.setAttribute('data-theme', savedTheme);
+                } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
+                    document.documentElement.setAttribute('data-theme', 'light');
+                } else {
+                    document.documentElement.setAttribute('data-theme', 'dark');
+                }
+            } catch (e) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
 </head>
 <body>
-    <header>
-        <a href="index.html" class="logo"><img src="logos/logo7.png" alt="" height="55px" width="160px"></a>
-        <!-- <a href="#" class="logo">Abdullah</a> -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
-        <nav>
-            <ul>
-                <a href="index.html"><i class="fa-solid fa-home"></i></a>
-                <a href="about.html"> <i class="fa-solid fa-user"></i> </a>
-                <a href="projects.html"> <i class="fa-solid fa-briefcase"></i> </a>
-                <a href="contact.html" class="active"> <i class="fa-solid fa-envelope"></i> </a>
-            </ul>
-        </nav>
-    </header>
+    <header class="header">
+        <a href="index.html" class="logo" aria-label="Abdullah Portfolio Home">
+            <img src="logos/logo7.png" alt="Abdullah Logo" width="160" height="55">
+        </a>
 
-    <section id="contact" class="contact">
-        <div class="contact-final_text">
-            <h2>Ready</h2>
-            <h2>For a</h2>
-            <h1><span>"Hello World"</span></h1>
-            <h2>Moment?</h2>
-        </div>
+        <div class="header-nav-group">
+            <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+                <ul class="nav-list">
+                    <li>
+                        <a href="index.html" class="nav-link" aria-label="Home">
+                            <i class="fa-solid fa-house" aria-hidden="true"></i>
+                            <span class="nav-text">Home</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="about.html" class="nav-link" aria-label="About">
+                            <i class="fa-solid fa-user" aria-hidden="true"></i>
+                            <span class="nav-text">About</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="projects.html" class="nav-link" aria-label="Projects">
+                            <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+                            <span class="nav-text">Projects</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="contact.html" class="nav-link active" aria-current="page" aria-label="Contact">
+                            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                            <span class="nav-text">Contact</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
 
-        <div class="contact-container">
-            <p>Find me on these platforms!</p>
+            <div class="header-controls">
+                <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to light theme" title="Toggle theme">
+                    <i class="fa-solid fa-sun icon-sun" aria-hidden="true"></i>
+                    <i class="fa-solid fa-moon icon-moon" aria-hidden="true"></i>
+                </button>
 
-            <div class="contacts-grid">
-                <a href="mailto:abdullah.ahad2245@gmail.com" class="contact-box" target="_blank" rel="noopener noreferrer">
-                    <img src="icons/gmail.png" alt="Gmail">
-                </a>
-                <a href="https://wa.me/+8801533565931" class="contact-box" target="_blank" rel="noopener noreferrer">
-                    <img src="icons/whatsapp.png" alt="Whatsapp">
-                </a>
-                <a href="https://www.instagram.com/abdullah_ahad_40/" class="contact-box" target="_blank" rel="noopener noreferrer">
-                    <img src="icons/instagram.png" alt="Instagram">
-                </a>
-                <a href="https://www.facebook.com/abdullah.ahad.9809672/" class="contact-box" target="_blank" rel="noopener noreferrer">
-                    <img src="icons/facebook.png" alt="Facebook">
-                </a>
-                <a href="https://discord.com/users/506444772194648081" class="contact-box" target="_blank" rel="noopener noreferrer">
-                    <img src="icons/discord.png" alt="Discord">
-                </a>
-                <a href="https://github.com/AbdullahAhad40" class="contact-box" target="_blank" rel="noopener noreferrer">
-                    <img src="icons/github.png" alt="Github">
-                </a>
+                <button type="button" class="mobile-nav-toggle" id="mobileNavToggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+                    <i class="fa-solid fa-bars icon-hamburger" aria-hidden="true"></i>
+                    <i class="fa-solid fa-xmark icon-close" aria-hidden="true"></i>
+                </button>
             </div>
         </div>
-    </section>
+    </header>
+
+    <main id="main-content">
+        <section id="contact" class="contact">
+            <div class="contact-final_text reveal">
+                <h2>Ready</h2>
+                <h2>For a</h2>
+                <h1><span>&quot;Hello World&quot;</span></h1>
+                <h2>Moment?</h2>
+            </div>
+
+            <div class="contact-container reveal reveal-delay-1">
+                <p>Find me on these platforms!</p>
+
+                <div class="contacts-grid">
+                    <a href="mailto:abdullah.ahad2245@gmail.com" class="contact-box" target="_blank" rel="noopener noreferrer" aria-label="Send email to Abdullah">
+                        <img src="icons/gmail.png" alt="Gmail logo" width="50" height="50">
+                    </a>
+                    <a href="https://wa.me/+8801533565931" class="contact-box" target="_blank" rel="noopener noreferrer" aria-label="Chat with Abdullah on WhatsApp">
+                        <img src="icons/whatsapp.png" alt="WhatsApp logo" width="50" height="50">
+                    </a>
+                    <a href="https://www.instagram.com/abdullah_ahad_40/" class="contact-box" target="_blank" rel="noopener noreferrer" aria-label="View Abdullah's Instagram profile">
+                        <img src="icons/instagram.png" alt="Instagram logo" width="50" height="50">
+                    </a>
+                    <a href="https://www.facebook.com/abdullah.ahad.9809672/" class="contact-box" target="_blank" rel="noopener noreferrer" aria-label="View Abdullah's Facebook profile">
+                        <img src="icons/facebook.png" alt="Facebook logo" width="50" height="50">
+                    </a>
+                    <a href="https://discord.com/users/506444772194648081" class="contact-box" target="_blank" rel="noopener noreferrer" aria-label="Connect with Abdullah on Discord">
+                        <img src="icons/discord.png" alt="Discord logo" width="50" height="50">
+                    </a>
+                    <a href="https://github.com/AbdullahAhad40" class="contact-box" target="_blank" rel="noopener noreferrer" aria-label="View Abdullah's GitHub profile">
+                        <img src="icons/github.png" alt="GitHub logo" width="50" height="50">
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <footer>
         <p>&copy; 2026 Md. Abdullah. All rights reserved.</p>
