@@ -1,104 +1,208 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio of Md. Abdullah - Computer Science Student & Aspiring Web Developer">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Md. Abdullah — Computer Science and Engineering student at University of Asia Pacific, focused on software development and object-oriented programming.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
     <link rel="icon" type="image/png" href="logos/logo8.png">
-    <title>Home | Abdullah</title>
-    <script src="app.js" defer></script>
-    <!-- Prevent Theme Flash (FOUC) -->
+    <title>Md. Abdullah — Developer Portfolio</title>
+    <noscript><style>
+        .preloader{display:none!important}
+        body{overflow:auto!important}
+        @media (max-width:980px) {
+            .menu-button{display:none!important}
+            .primary-nav{display:block!important}
+        }
+    </style></noscript>
     <script>
         (function () {
             try {
-                const savedTheme = localStorage.getItem('theme');
-                if (savedTheme === 'light' || savedTheme === 'dark') {
-                    document.documentElement.setAttribute('data-theme', savedTheme);
-                } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
-                    document.documentElement.setAttribute('data-theme', 'light');
-                } else {
-                    document.documentElement.setAttribute('data-theme', 'dark');
-                }
-            } catch (e) {
-                document.documentElement.setAttribute('data-theme', 'dark');
+                const saved = localStorage.getItem("portfolio-theme");
+                document.documentElement.dataset.theme = saved === "light" || saved === "dark" ? saved : "dark";
+            } catch (_) {
+                document.documentElement.dataset.theme = "dark";
             }
-        })();
+        }());
     </script>
 </head>
 <body>
-    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div class="scroll-progress" data-scroll-progress aria-hidden="true"></div>
+    <div class="preloader" role="status" aria-label="Loading portfolio">
+        <div class="preloader-inner">
+            <div class="preloader-mark">MA</div>
+            <span class="preloader-label">Loading portfolio</span>
+            <button type="button" data-loader-dismiss>Skip intro</button>
+        </div>
+    </div>
 
-    <header class="header">
-        <a href="index.html" class="logo" aria-label="Abdullah Portfolio Home">
-            <img src="logos/logo7.png" alt="Abdullah Logo" width="160" height="55">
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Md. Abdullah, home">
+            <span class="brand-mark">MA</span>
+            <span class="brand-name">ABDULLAH</span>
         </a>
-
-        <div class="header-nav-group">
-            <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
-                <ul class="nav-list">
-                    <li>
-                        <a href="index.html" class="nav-link active" aria-current="page" aria-label="Home">
-                            <i class="fa-solid fa-house" aria-hidden="true"></i>
-                            <span class="nav-text">Home</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="about.html" class="nav-link" aria-label="About">
-                            <i class="fa-solid fa-user" aria-hidden="true"></i>
-                            <span class="nav-text">About</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="projects.html" class="nav-link" aria-label="Projects">
-                            <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
-                            <span class="nav-text">Projects</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="contact.html" class="nav-link" aria-label="Contact">
-                            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
-                            <span class="nav-text">Contact</span>
-                        </a>
-                    </li>
-                </ul>
-            </nav>
-
-            <div class="header-controls">
-                <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to light theme" title="Toggle theme">
-                    <i class="fa-solid fa-sun icon-sun" aria-hidden="true"></i>
-                    <i class="fa-solid fa-moon icon-moon" aria-hidden="true"></i>
-                </button>
-
-                <button type="button" class="mobile-nav-toggle" id="mobileNavToggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
-                    <i class="fa-solid fa-bars icon-hamburger" aria-hidden="true"></i>
-                    <i class="fa-solid fa-xmark icon-close" aria-hidden="true"></i>
-                </button>
-            </div>
+        <nav class="primary-nav" data-primary-nav aria-label="Primary navigation">
+            <ul class="nav-links">
+                <li><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
+                <li><a class="nav-link" href="projects.html">Work</a></li>
+                <li><a class="nav-link" href="about.html">About</a></li>
+                <li><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions">
+            <button class="icon-button" type="button" data-theme-toggle aria-label="Switch theme">
+                <span data-theme-icon aria-hidden="true">◐</span>
+            </button>
+            <button class="menu-button" type="button" data-menu-toggle aria-expanded="false" aria-label="Toggle navigation"><span></span></button>
         </div>
     </header>
 
     <main id="main-content">
-        <section class="home">
-            <div class="home-img reveal">
-                <img src="profile-pic/profile-pic_1.png" alt="Profile photo of Md. Abdullah" width="280" height="280">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow hero-kicker">CSE Student / Dhaka</p>
+                    <h1 class="hero-title" id="hero-title">
+                        <span class="line"><span class="line-inner">Md.</span></span>
+                        <span class="line"><span class="line-inner accent">Abdullah</span></span>
+                        <span class="line"><span class="line-inner outline">Developer</span></span>
+                    </h1>
+                    <p class="hero-summary">Computer Science and Engineering student building practical software with Java, C/C++, Python, HTML, CSS, and MySQL.</p>
+                    <div class="hero-actions">
+                        <a class="button" href="projects.html">View selected work <span class="button-arrow" aria-hidden="true">↗</span></a>
+                        <a class="button secondary" href="contact.html">Get in touch</a>
+                    </div>
+                </div>
+                <div class="portrait-stage" data-portrait>
+                    <div class="portrait-frame">
+                        <img src="profile-pic/profile-pic_1.webp" alt="Md. Abdullah" width="900" height="1125" fetchpriority="high">
+                    </div>
+                    <div class="portrait-meta">
+                        <span>FOCUS / 01</span>
+                        <strong>Software development</strong>
+                    </div>
+                    <div class="portrait-cross" aria-hidden="true"></div>
+                </div>
             </div>
-            <div class="home-content reveal reveal-delay-1">
-                <h1>Hi, it's <span>Abdullah!</span></h1>
-                <h3 class="typing-text">I'm a<span> student </span> and aspiring to be a <span> web developer</span></h3>
+        </section>
 
-                <p>
-                    I'm interested in the intersection of technology and user experience.
-                </p>
-                
-                <a href="about.html" class="btn">Learn More About Me</a>
+        <section class="section" id="work" aria-labelledby="work-title">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-index">01 / WORK</span>
+                    <div>
+                        <h2 class="section-title" id="work-title">Selected projects</h2>
+                        <p class="section-copy">A small collection of Java, database, C, and digital logic work.</p>
+                    </div>
+                </div>
+                <div class="featured-grid">
+                    <a class="project-card featured reveal" href="https://github.com/AbdullahAhad40/StudentManagementSystem" target="_blank" rel="noopener noreferrer" data-category="java">
+                        <div class="project-art" aria-hidden="true">
+                            <div class="art-window">
+                                <div class="art-window-bar"><i></i><i></i><i></i></div>
+                                <div class="art-window-body">
+                                    <div class="art-sidebar"><i></i><i></i><i></i><i></i></div>
+                                    <div class="art-table"><i></i><i></i><i></i><i></i></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-card-body">
+                            <span class="project-number">PROJECT / 001</span>
+                            <h3 class="project-title">Student Management System</h3>
+                            <p class="project-description">A modular CLI application for managing student records with file-based persistent storage.</p>
+                            <div class="project-foot">
+                                <div class="tag-list"><span class="tag">Java</span><span class="tag">OOP</span><span class="tag">File handling</span></div>
+                                <span class="project-link">GitHub ↗</span>
+                            </div>
+                        </div>
+                    </a>
+                    <a class="project-card reveal" href="https://github.com/AbdullahAhad40/Online-Shopping-Management-System-Database" target="_blank" rel="noopener noreferrer" data-category="database">
+                        <div class="project-art" aria-hidden="true">
+                            <div class="art-schema">
+                                <div class="schema-node"><strong>PRODUCT</strong><i></i><i></i><i></i></div>
+                                <div class="schema-node"><strong>CUSTOMER</strong><i></i><i></i><i></i></div>
+                                <div class="schema-node"><strong>ORDER</strong><i></i><i></i><i></i></div>
+                            </div>
+                        </div>
+                        <div class="project-card-body">
+                            <span class="project-number">PROJECT / 002</span>
+                            <h3 class="project-title">Online Shopping Database</h3>
+                            <p class="project-description">A structured database for managing products, customers, and transactions.</p>
+                            <div class="project-foot"><div class="tag-list"><span class="tag">MySQL</span><span class="tag">SQL</span></div><span class="project-link">GitHub ↗</span></div>
+                        </div>
+                    </a>
+                    <a class="project-card reveal" href="https://github.com/AbdullahAhad40/BasicFoodDeliverySystem" target="_blank" rel="noopener noreferrer" data-category="java">
+                        <div class="project-art" aria-hidden="true">
+                            <div class="art-flow"><div class="flow-node"><span>MENU</span></div><div class="flow-node"><span>ORDER</span></div><div class="flow-node"><span>ITEM</span></div><div class="flow-node"><span>DATA</span></div></div>
+                        </div>
+                        <div class="project-card-body">
+                            <span class="project-number">PROJECT / 003</span>
+                            <h3 class="project-title">Food Delivery System</h3>
+                            <p class="project-description">A modular Java application for food inventory and delivery, built around object-oriented principles.</p>
+                            <div class="project-foot"><div class="tag-list"><span class="tag">Java</span><span class="tag">OOP</span></div><span class="project-link">GitHub ↗</span></div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="skills" aria-labelledby="skills-title">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-index">02 / SKILLS</span>
+                    <div>
+                        <h2 class="section-title" id="skills-title">Technical toolkit</h2>
+                        <p class="section-copy">Languages and tools used across coursework and personal projects.</p>
+                    </div>
+                </div>
+                <div class="skills-grid reveal">
+                    <div class="skill-group"><h3>Languages</h3><div class="skill-list"><span class="skill-item">Java</span><span class="skill-item">C</span><span class="skill-item">C++</span><span class="skill-item">Python</span></div></div>
+                    <div class="skill-group"><h3>Web</h3><div class="skill-list"><span class="skill-item">HTML5</span><span class="skill-item">CSS3</span></div></div>
+                    <div class="skill-group"><h3>Data</h3><div class="skill-list"><span class="skill-item">MySQL</span></div></div>
+                    <div class="skill-group"><h3>Tools</h3><div class="skill-list"><span class="skill-item">Git</span><span class="skill-item">GitHub</span></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="about" aria-labelledby="about-title">
+            <div class="container about-layout">
+                <div class="about-portrait reveal"><img src="profile-pic/profile-pic_2.webp" alt="Md. Abdullah" width="800" height="1000" loading="lazy"></div>
+                <div class="about-copy reveal">
+                    <p class="eyebrow">About</p>
+                    <h2 id="about-title">Learning by building.</h2>
+                    <p class="lead">I am a Computer Science and Engineering student at University of Asia Pacific with a focus on object-oriented programming and full-stack development.</p>
+                    <div class="about-details">
+                        <div class="detail-block"><h3>Academic focus</h3><p>Object-oriented programming, data structures, algorithms, and web technologies.</p></div>
+                        <div class="detail-block"><h3>Current direction</h3><ul><li>Scalable, maintainable applications</li><li>Open-source contribution</li><li>Full-stack development</li></ul></div>
+                    </div>
+                    <a class="button" href="about.html" style="margin-top:2rem">More about me <span class="button-arrow" aria-hidden="true">↗</span></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="closing-title">
+            <div class="container contact-layout">
+                <p class="eyebrow">Next conversation</p>
+                <h2 class="contact-title" id="closing-title">Let’s <span class="accent">talk.</span></h2>
+                <div class="contact-list reveal">
+                    <a class="contact-row" href="mailto:abdullah.ahad2245@gmail.com">
+                        <span class="contact-label">Email</span><span class="contact-value">abdullah.ahad2245@gmail.com</span><span class="contact-arrow">↗</span>
+                    </a>
+                    <a class="contact-row" href="https://github.com/AbdullahAhad40" target="_blank" rel="noopener noreferrer">
+                        <span class="contact-label">GitHub</span><span class="contact-value">AbdullahAhad40</span><span class="contact-arrow">↗</span>
+                    </a>
+                </div>
             </div>
         </section>
     </main>
 
-    <footer>
-        <p>&copy; 2026 Md. Abdullah. All rights reserved.</p>
+    <footer class="site-footer">
+        <div class="container footer-bottom"><span>© 2026 Md. Abdullah</span><span>Dhaka, Bangladesh</span></div>
     </footer>
+    <script type="module" src="assets/js/app.js"></script>
 </body>
 </html>

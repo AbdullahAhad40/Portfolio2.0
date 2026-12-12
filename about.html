@@ -1,238 +1,95 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="About Md. Abdullah - Education, Skills, Achievements, and Certificates">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="About Md. Abdullah — Computer Science and Engineering student at University of Asia Pacific.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
     <link rel="icon" type="image/png" href="logos/logo8.png">
-    <title>About | Abdullah</title>
-    <script src="app.js" defer></script>
-    <!-- Prevent Theme Flash (FOUC) -->
-    <script>
-        (function () {
-            try {
-                const savedTheme = localStorage.getItem('theme');
-                if (savedTheme === 'light' || savedTheme === 'dark') {
-                    document.documentElement.setAttribute('data-theme', savedTheme);
-                } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
-                    document.documentElement.setAttribute('data-theme', 'light');
-                } else {
-                    document.documentElement.setAttribute('data-theme', 'dark');
-                }
-            } catch (e) {
-                document.documentElement.setAttribute('data-theme', 'dark');
-            }
-        })();
-    </script>
+    <title>About — Md. Abdullah</title>
+    <noscript><style>
+        .preloader{display:none!important}
+        body{overflow:auto!important}
+        @media (max-width:980px) {
+            .menu-button{display:none!important}
+            .primary-nav{display:block!important}
+        }
+    </style></noscript>
+    <script>(function(){try{var t=localStorage.getItem("portfolio-theme");document.documentElement.dataset.theme=t==="light"||t==="dark"?t:"dark"}catch(e){document.documentElement.dataset.theme="dark"}}())</script>
 </head>
 <body>
-    <a href="#main-content" class="skip-link">Skip to main content</a>
-
-    <header class="header">
-        <a href="index.html" class="logo" aria-label="Abdullah Portfolio Home">
-            <img src="logos/logo7.png" alt="Abdullah Logo" width="160" height="55">
-        </a>
-
-        <div class="header-nav-group">
-            <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
-                <ul class="nav-list">
-                    <li>
-                        <a href="index.html" class="nav-link" aria-label="Home">
-                            <i class="fa-solid fa-house" aria-hidden="true"></i>
-                            <span class="nav-text">Home</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="about.html" class="nav-link active" aria-current="page" aria-label="About">
-                            <i class="fa-solid fa-user" aria-hidden="true"></i>
-                            <span class="nav-text">About</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="projects.html" class="nav-link" aria-label="Projects">
-                            <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
-                            <span class="nav-text">Projects</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="contact.html" class="nav-link" aria-label="Contact">
-                            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
-                            <span class="nav-text">Contact</span>
-                        </a>
-                    </li>
-                </ul>
-            </nav>
-
-            <div class="header-controls">
-                <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to light theme" title="Toggle theme">
-                    <i class="fa-solid fa-sun icon-sun" aria-hidden="true"></i>
-                    <i class="fa-solid fa-moon icon-moon" aria-hidden="true"></i>
-                </button>
-
-                <button type="button" class="mobile-nav-toggle" id="mobileNavToggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
-                    <i class="fa-solid fa-bars icon-hamburger" aria-hidden="true"></i>
-                    <i class="fa-solid fa-xmark icon-close" aria-hidden="true"></i>
-                </button>
-            </div>
-        </div>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div class="scroll-progress" data-scroll-progress aria-hidden="true"></div>
+    <div class="preloader" role="status" aria-label="Loading portfolio"><div class="preloader-inner"><div class="preloader-mark">MA</div><span class="preloader-label">Loading portfolio</span><button type="button" data-loader-dismiss>Skip intro</button></div></div>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Md. Abdullah, home"><span class="brand-mark">MA</span><span class="brand-name">ABDULLAH</span></a>
+        <nav class="primary-nav" data-primary-nav aria-label="Primary navigation"><ul class="nav-links"><li><a class="nav-link" href="index.html">Home</a></li><li><a class="nav-link" href="projects.html">Work</a></li><li><a class="nav-link" href="about.html" aria-current="page">About</a></li><li><a class="nav-link" href="contact.html">Contact</a></li></ul></nav>
+        <div class="header-actions"><button class="icon-button" type="button" data-theme-toggle aria-label="Switch theme"><span data-theme-icon aria-hidden="true">◐</span></button><button class="menu-button" type="button" data-menu-toggle aria-expanded="false" aria-label="Toggle navigation"><span></span></button></div>
     </header>
 
     <main id="main-content">
-        <section id="about" class="about">
-            <div class="about-me reveal">
-                <h3>About Me</h3>
-                <p>
-                    I am a Computer Science student with a strong focus on object-oriented programming.
-                </p>
-                <p>
-                    I am still developing my expertise, but I am consistently working to strengthen my skills and understanding.
-                </p>
-            </div>        
-
-            <div class="education-section reveal">
-                <h2 class="section-title"><span class="diamond">&#128214;</span> Education <span class="diamond">&#128214;</span></h2>
-                <div class="education-grid">
-                    <a href="https://www.uap-bd.edu/" target="_blank" rel="noopener noreferrer" class="glass-card education-card" aria-label="University of Asia Pacific - BSc in Computer Science & Engineering">
-                        <div class="edu-icon"><img src="logos/uap_logo.png" alt="University of Asia Pacific Logo" height="100" width="100"></div>
-                        <h3>BSc in Computer Science & Engineering</h3>
-                        <p>University of Asia Pacific</p>
-                    </a>
-                    <a href="https://udayan.edu.bd/" target="_blank" rel="noopener noreferrer" class="glass-card education-card" aria-label="Udayan Uchcha Madhyamik Bidyalaya - Higher Secondary Certificate">
-                        <div class="edu-icon"><img src="logos/UB_logo.png" alt="Udayan Uchcha Madhyamik Bidyalaya Logo" height="100" width="150"></div>
-                        <h3>Higher Secondary Certificate (HSC)</h3>
-                        <p>Udayan Uchcha Madhyamik Bidyalaya</p>
-                    </a>
-                    <a href="https://udayan.edu.bd/" target="_blank" rel="noopener noreferrer" class="glass-card education-card" aria-label="Udayan Uchcha Madhyamik Bidyalaya - Secondary School Certificate">
-                        <div class="edu-icon"><img src="logos/UB_logo.png" alt="Udayan Uchcha Madhyamik Bidyalaya Logo" height="100" width="150"></div>
-                        <h3>Secondary School Certificate (SSC)</h3>
-                        <p>Udayan Uchcha Madhyamik Bidyalaya</p>
-                    </a>
-                </div>
-            </div>
-
-            <div class="skills-section reveal">
-                <h2 class="section-title"><span class="symbol">&lt;/&gt;</span> Skills <span class="symbol">&lt;/&gt;</span> </h2>
-
-                <div class="skills-grid">
-                    <div class="skill-box" title="Microsoft Office">
-                        <img src="https://img.icons8.com/color/512/microsoft-office-2019.png" alt="Microsoft Office logo" height="60" width="60" loading="lazy">
-                    </div>
-                    <div class="skill-box" title="C Programming">
-                        <img src="https://img.icons8.com/color/512/c-programming.png" alt="C programming language logo" height="60" width="60" loading="lazy">
-                    </div>
-                    <div class="skill-box" title="C++">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++ programming language logo" height="60" width="60" loading="lazy">
-                    </div>
-                    <div class="skill-box" title="LaTeX">
-                        <img src="https://img.icons8.com/color/512/latex.png" alt="LaTeX logo" height="60" width="60" loading="lazy">
-                    </div>
-                    <div class="skill-box" title="Java">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java programming language logo" height="60" width="60" loading="lazy">
-                    </div>
-                    <div class="skill-box" title="Python">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python programming language logo" height="60" width="60" loading="lazy">
-                    </div>
-                    <div class="skill-box" title="HTML5">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5 logo" height="60" width="60" loading="lazy">
-                    </div>
-                    <div class="skill-box" title="CSS3">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3 logo" height="60" width="60" loading="lazy">
-                    </div>
-                    <div class="skill-box" title="MySQL">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL database logo" height="60" width="60" loading="lazy">
+        <section class="section" aria-labelledby="about-title" style="padding-top:10rem">
+            <div class="container">
+                <div class="section-heading reveal"><span class="section-index">01 / PROFILE</span><div><p class="eyebrow">About me</p><h1 class="section-title" id="about-title">Md. Abdullah</h1></div></div>
+                <div class="about-layout">
+                    <div class="about-portrait reveal"><img src="profile-pic/profile-pic_2.webp" alt="Md. Abdullah" width="800" height="1000" fetchpriority="high"></div>
+                    <div class="about-copy reveal">
+                        <p class="lead">I am a Computer Science and Engineering student at University of Asia Pacific with a strong focus on object-oriented programming and full-stack development.</p>
+                        <p class="lead" style="font-size:1rem;margin-top:1.25rem">I work to strengthen my understanding through practical projects in Java, C/C++, Python, databases, and web technologies.</p>
+                        <div class="about-details">
+                            <div class="detail-block"><h3>Professional goals</h3><ul><li>Build scalable, maintainable applications</li><li>Contribute to open-source projects</li><li>Specialize in full-stack development</li><li>Mentor junior developers</li></ul></div>
+                            <div class="detail-block"><h3>Technical interests</h3><p>Object-oriented design, structured data, web interfaces, and reliable file-based applications.</p></div>
+                        </div>
+                        <a class="button" href="projects.html" style="margin-top:2rem">Explore projects <span class="button-arrow" aria-hidden="true">↗</span></a>
                     </div>
                 </div>
             </div>
+        </section>
 
-            <div class="achievements reveal">
-                <h2 class="section-title"><span class="diamond">&#127942;</span> Achievements <span class="diamond">&#127942;</span></h2>
-
-                <div class="achievement_grid">
-                    <div class="achievement_box">
-                        <p class="emoji" aria-hidden="true">
-                            <i class="fa-solid fa-award" style="font-size: 2em;"></i>
-                        </p>
-                        <p>Secured 2nd position in the Inter-school ICT Olympiad organized by Udayan Uchcha Madhyamik Bidyalaya in 2016.</p>
-                    </div>
-                    <div class="achievement_box">
-                        <p class="emoji" aria-hidden="true">
-                            <i class="fa-solid fa-medal" style="font-size: 2em;"></i>
-                        </p>
-                        <p>Secured Fall 2023 Vice Chancellor Award in University of Asia Pacific</p>
-                    </div>
-                    <div class="achievement_box">
-                        <p class="emoji" aria-hidden="true">
-                            <i class="fa-solid fa-medal" style="font-size: 2em;"></i>
-                        </p>
-                        <p>Secured Spring 2024 Vice Chancellor Award in University of Asia Pacific</p>
-                    </div>
-                    <div class="achievement_box">
-                        <p class="emoji" aria-hidden="true">
-                            <i class="fa-solid fa-trophy" style="font-size: 2em;"></i>
-                        </p>
-                        <p>Secured Fall 2024 Vice Chancellor Award in University of Asia Pacific</p>
-                    </div>
+        <section class="section" aria-labelledby="education-title">
+            <div class="container">
+                <div class="section-heading reveal"><span class="section-index">02 / EDUCATION</span><div><h2 class="section-title" id="education-title">Academic background</h2></div></div>
+                <div class="timeline reveal">
+                    <div class="timeline-row"><time>University</time><div><h3>BSc in Computer Science and Engineering</h3><p>University of Asia Pacific</p></div></div>
+                    <div class="timeline-row"><time>HSC</time><div><h3>Higher Secondary Certificate</h3><p>Udayan Uchcha Madhyamik Bidyalaya — Science stream</p></div></div>
+                    <div class="timeline-row"><time>SSC</time><div><h3>Secondary School Certificate</h3><p>Udayan Uchcha Madhyamik Bidyalaya — completed with A+ in all subjects</p></div></div>
                 </div>
             </div>
+        </section>
 
-            <div class="Certificates reveal">
-                <h2 class="section-title"><span class="diamond">&#128220;</span> Certificates <span class="diamond">&#128220;</span></h2>
+        <section class="section" aria-labelledby="recognition-title">
+            <div class="container">
+                <div class="section-heading reveal"><span class="section-index">03 / CERTIFICATES</span><div><h2 class="section-title" id="recognition-title">Certificates & recognition</h2></div></div>
+                <div class="certificate-grid reveal">
+                    <a class="certificate" href="certificates/Image to PDF 20260225 04.17.08_1.webp" data-certificate data-title="Vice Chancellor's List — Fall 2023 — issued November 11, 2024"><img src="certificates/Image to PDF 20260225 04.17.08_1.webp" alt="University of Asia Pacific recognition for Md. Abdullah on the Vice Chancellor's List of Meritorious Students for Fall 2023, issued November 11, 2024" width="1400" height="1050" loading="lazy"><span>Vice Chancellor's List / Fall 2023</span></a>
+                    <a class="certificate" href="certificates/Image to PDF 20260225 04.17.08_2.webp" data-certificate data-title="Vice Chancellor's List — Spring 2024 — issued April 16, 2025"><img src="certificates/Image to PDF 20260225 04.17.08_2.webp" alt="University of Asia Pacific recognition for Md. Abdullah on the Vice Chancellor's List of Meritorious Students for Spring 2024, issued April 16, 2025" width="1400" height="1050" loading="lazy"><span>Vice Chancellor's List / Spring 2024</span></a>
+                    <a class="certificate" href="certificates/Image to PDF 20260225 04.17.08_3.webp" data-certificate data-title="Vice Chancellor's List — Fall 2024 — issued October 14, 2025"><img src="certificates/Image to PDF 20260225 04.17.08_3.webp" alt="University of Asia Pacific recognition for Md. Abdullah on the Vice Chancellor's List of Meritorious Students for Fall 2024, issued October 14, 2025" width="1400" height="1050" loading="lazy"><span>Vice Chancellor's List / Fall 2024</span></a>
+                </div>
+            </div>
+        </section>
 
-                <div class="certificates-grid">
-                    <a href="certificates/Image to PDF 20260225 04.17.08_1.jpg" target="_blank" rel="noopener noreferrer" class="cert-item" data-title="Vice Chancellor's Award (3.96 GPA)" aria-label="View Vice Chancellor's Award (3.96 GPA) Certificate">
-                        <div class="cert-thumb">
-                            <img src="certificates/Image to PDF 20260225 04.17.08_1.jpg" alt="Vice Chancellor's Award certificate with 3.96 GPA, Semester 1.1" width="300" height="212" loading="lazy">
-                        </div>
-                        <span class="cert-caption">Vice Chancellor's Award (3.96 GPA)</span>
-                    </a>
-                    <a href="certificates/Image to PDF 20260225 04.17.08_2.jpg" target="_blank" rel="noopener noreferrer" class="cert-item" data-title="Vice Chancellor's Award (3.96 GPA)" aria-label="View Vice Chancellor's Award (3.96 GPA) Certificate">
-                        <div class="cert-thumb">
-                            <img src="certificates/Image to PDF 20260225 04.17.08_2.jpg" alt="Vice Chancellor's Award certificate with 3.96 GPA, Semester 1.2" width="300" height="212" loading="lazy">
-                        </div>
-                        <span class="cert-caption">Vice Chancellor's Award (3.96 GPA)</span>
-                    </a>
-                    <a href="certificates/Image to PDF 20260225 04.17.08_3.jpg" target="_blank" rel="noopener noreferrer" class="cert-item" data-title="Vice Chancellor's Award (4.00 GPA)" aria-label="View Vice Chancellor's Award (4.00 GPA) Certificate">
-                        <div class="cert-thumb">
-                            <img src="certificates/Image to PDF 20260225 04.17.08_3.jpg" alt="Vice Chancellor's Award certificate with 4.00 GPA, Semester 2.1" width="300" height="212" loading="lazy">
-                        </div>
-                        <span class="cert-caption">Vice Chancellor's Award (4.00 GPA)</span>
-                    </a>
+        <section class="section" aria-labelledby="skills-title">
+            <div class="container">
+                <div class="section-heading reveal"><span class="section-index">04 / SKILLS</span><div><h2 class="section-title" id="skills-title">Technical toolkit</h2></div></div>
+                <div class="skills-grid reveal">
+                    <div class="skill-group"><h3>Languages</h3><div class="skill-list"><span class="skill-item">Java</span><span class="skill-item">C</span><span class="skill-item">C++</span><span class="skill-item">Python</span></div></div>
+                    <div class="skill-group"><h3>Web</h3><div class="skill-list"><span class="skill-item">HTML5</span><span class="skill-item">CSS3</span></div></div>
+                    <div class="skill-group"><h3>Data</h3><div class="skill-list"><span class="skill-item">MySQL</span></div></div>
+                    <div class="skill-group"><h3>Tools</h3><div class="skill-list"><span class="skill-item">Git</span><span class="skill-item">GitHub</span></div></div>
                 </div>
             </div>
         </section>
     </main>
 
-    <!-- Accessible Certificate Lightbox -->
-    <dialog id="certLightbox" class="cert-lightbox" aria-labelledby="lightboxTitle">
-        <div class="lightbox-surface">
-            <div class="lightbox-header">
-                <h3 id="lightboxTitle" class="lightbox-title">Certificate</h3>
-                <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close certificate viewer">
-                    <i class="fa-solid fa-xmark" aria-hidden="true"></i>
-                </button>
-            </div>
-            <div class="lightbox-body">
-                <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous certificate">
-                    <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
-                </button>
-                <figure class="lightbox-figure">
-                    <img id="lightboxImg" src="" alt="">
-                    <figcaption id="lightboxCaption" class="lightbox-caption"></figcaption>
-                </figure>
-                <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next certificate">
-                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
-                </button>
-            </div>
-            <div class="lightbox-footer">
-                <span id="lightboxCounter" class="lightbox-counter">1 / 3</span>
-            </div>
-        </div>
+    <dialog class="lightbox" data-lightbox aria-label="Certificate preview">
+        <div class="lightbox-bar"><strong data-lightbox-title>Certificate</strong><button class="lightbox-close" type="button" data-lightbox-close aria-label="Close certificate preview">×</button></div>
+        <img data-lightbox-image alt="">
     </dialog>
 
-    <footer>
-        <p>&copy; 2026 Md. Abdullah. All rights reserved.</p>
-    </footer>
+    <footer class="site-footer"><div class="container footer-bottom"><span>© 2026 Md. Abdullah</span><span>Dhaka, Bangladesh</span></div></footer>
+    <script type="module" src="assets/js/app.js"></script>
 </body>
 </html>

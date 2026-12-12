@@ -1,122 +1,79 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Contact Md. Abdullah - Connect via Email, WhatsApp, Instagram, Facebook, Discord, or GitHub">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Contact Md. Abdullah by email, WhatsApp, GitHub, or social profiles.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
     <link rel="icon" type="image/png" href="logos/logo8.png">
-    <title>Contact | Abdullah</title>
-    <script src="app.js" defer></script>
-    <!-- Prevent Theme Flash (FOUC) -->
-    <script>
-        (function () {
-            try {
-                const savedTheme = localStorage.getItem('theme');
-                if (savedTheme === 'light' || savedTheme === 'dark') {
-                    document.documentElement.setAttribute('data-theme', savedTheme);
-                } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
-                    document.documentElement.setAttribute('data-theme', 'light');
-                } else {
-                    document.documentElement.setAttribute('data-theme', 'dark');
-                }
-            } catch (e) {
-                document.documentElement.setAttribute('data-theme', 'dark');
-            }
-        })();
-    </script>
+    <title>Contact — Md. Abdullah</title>
+    <noscript><style>
+        .preloader{display:none!important}
+        body{overflow:auto!important}
+        @media (max-width:980px) {
+            .menu-button{display:none!important}
+            .primary-nav{display:block!important}
+        }
+    </style></noscript>
+    <script>(function(){try{var t=localStorage.getItem("portfolio-theme");document.documentElement.dataset.theme=t==="light"||t==="dark"?t:"dark"}catch(e){document.documentElement.dataset.theme="dark"}}())</script>
 </head>
 <body>
-    <a href="#main-content" class="skip-link">Skip to main content</a>
-
-    <header class="header">
-        <a href="index.html" class="logo" aria-label="Abdullah Portfolio Home">
-            <img src="logos/logo7.png" alt="Abdullah Logo" width="160" height="55">
-        </a>
-
-        <div class="header-nav-group">
-            <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
-                <ul class="nav-list">
-                    <li>
-                        <a href="index.html" class="nav-link" aria-label="Home">
-                            <i class="fa-solid fa-house" aria-hidden="true"></i>
-                            <span class="nav-text">Home</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="about.html" class="nav-link" aria-label="About">
-                            <i class="fa-solid fa-user" aria-hidden="true"></i>
-                            <span class="nav-text">About</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="projects.html" class="nav-link" aria-label="Projects">
-                            <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
-                            <span class="nav-text">Projects</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="contact.html" class="nav-link active" aria-current="page" aria-label="Contact">
-                            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
-                            <span class="nav-text">Contact</span>
-                        </a>
-                    </li>
-                </ul>
-            </nav>
-
-            <div class="header-controls">
-                <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to light theme" title="Toggle theme">
-                    <i class="fa-solid fa-sun icon-sun" aria-hidden="true"></i>
-                    <i class="fa-solid fa-moon icon-moon" aria-hidden="true"></i>
-                </button>
-
-                <button type="button" class="mobile-nav-toggle" id="mobileNavToggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
-                    <i class="fa-solid fa-bars icon-hamburger" aria-hidden="true"></i>
-                    <i class="fa-solid fa-xmark icon-close" aria-hidden="true"></i>
-                </button>
-            </div>
-        </div>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div class="scroll-progress" data-scroll-progress aria-hidden="true"></div>
+    <div class="preloader" role="status" aria-label="Loading portfolio"><div class="preloader-inner"><div class="preloader-mark">MA</div><span class="preloader-label">Loading portfolio</span><button type="button" data-loader-dismiss>Skip intro</button></div></div>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Md. Abdullah, home"><span class="brand-mark">MA</span><span class="brand-name">ABDULLAH</span></a>
+        <nav class="primary-nav" data-primary-nav aria-label="Primary navigation"><ul class="nav-links"><li><a class="nav-link" href="index.html">Home</a></li><li><a class="nav-link" href="projects.html">Work</a></li><li><a class="nav-link" href="about.html">About</a></li><li><a class="nav-link" href="contact.html" aria-current="page">Contact</a></li></ul></nav>
+        <div class="header-actions"><button class="icon-button" type="button" data-theme-toggle aria-label="Switch theme"><span data-theme-icon aria-hidden="true">◐</span></button><button class="menu-button" type="button" data-menu-toggle aria-expanded="false" aria-label="Toggle navigation"><span></span></button></div>
     </header>
 
     <main id="main-content">
-        <section id="contact" class="contact">
-            <div class="contact-final_text reveal">
-                <h2>Ready</h2>
-                <h2>For a</h2>
-                <h1><span>&quot;Hello World&quot;</span></h1>
-                <h2>Moment?</h2>
-            </div>
-
-            <div class="contact-container reveal reveal-delay-1">
-                <p>Find me on these platforms!</p>
-
-                <div class="contacts-grid">
-                    <a href="mailto:abdullah.ahad2245@gmail.com" class="contact-box" target="_blank" rel="noopener noreferrer" aria-label="Send email to Abdullah">
-                        <img src="icons/gmail.png" alt="Gmail logo" width="50" height="50">
+        <section class="section contact-page-section" aria-labelledby="contact-title">
+            <div class="container contact-page-layout">
+                <div class="contact-copy reveal">
+                    <p class="eyebrow contact-kicker">04 / CONTACT</p>
+                    <h1 class="contact-title" id="contact-title"><span>Ready</span><span>For a</span><span class="contact-highlight">"Hello World"</span><span>Moment?</span></h1>
+                </div>
+                <div class="contact-options reveal" aria-labelledby="contact-options-title">
+                    <span class="contact-cross" aria-hidden="true"></span>
+                    <h2 class="contact-options-title" id="contact-options-title">Find me on these platforms!</h2>
+                    <div class="contact-list" aria-label="Contact options">
+                    <a class="contact-row" href="mailto:abdullah.ahad2245@gmail.com" data-copy="abdullah.ahad2245@gmail.com" aria-label="Email contact">
+                        <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M4 7l8 6 8-6"></path></svg>
+                        <span class="copy-action" data-copy-label data-tooltip="Copy email" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" focusable="false"><rect x="8" y="8" width="11" height="11" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg>
+                        </span>
+                        <span class="copy-status" data-copy-status aria-live="polite"></span>
                     </a>
-                    <a href="https://wa.me/+8801533565931" class="contact-box" target="_blank" rel="noopener noreferrer" aria-label="Chat with Abdullah on WhatsApp">
-                        <img src="icons/whatsapp.png" alt="WhatsApp logo" width="50" height="50">
+                    <a class="contact-row" href="https://wa.me/8801533565931" target="_blank" rel="noopener noreferrer" aria-label="Open WhatsApp" data-tooltip="WhatsApp">
+                        <svg class="contact-icon" viewBox="0 0 24 24" role="img" aria-label="WhatsApp" focusable="false"><path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.4L3.5 20l.9-4.2A8.5 8.5 0 1 1 20.5 11.7Z"></path><path d="M8.2 7.4c.2-.5.5-.5.8-.5h.4c.2 0 .4 0 .5.4l.8 2c.1.3 0 .5-.2.7l-.7.8c-.2.2-.1.4.1.7.6 1 1.4 1.8 2.5 2.4.3.2.5.2.7 0l1-1.2c.2-.2.4-.3.7-.2l2 .9c.3.1.5.3.5.5 0 .3-.1 1.2-.6 1.7-.5.5-1.2.8-2.1.8-1.1-.1-2.4-.5-4.1-1.6-1.5-.9-2.7-2.2-3.5-3.7-.8-1.5-.8-2.7-.2-3.6Z"></path></svg>
+                        <svg class="contact-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"></path></svg>
                     </a>
-                    <a href="https://www.instagram.com/abdullah_ahad_40/" class="contact-box" target="_blank" rel="noopener noreferrer" aria-label="View Abdullah's Instagram profile">
-                        <img src="icons/instagram.png" alt="Instagram logo" width="50" height="50">
+                    <a class="contact-row" href="https://www.instagram.com/abdullah_ahad_40/" target="_blank" rel="noopener noreferrer" aria-label="Open Instagram" data-tooltip="Instagram">
+                        <svg class="contact-icon" viewBox="0 0 24 24" role="img" aria-label="Instagram" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg>
+                        <svg class="contact-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"></path></svg>
                     </a>
-                    <a href="https://www.facebook.com/abdullah.ahad.9809672/" class="contact-box" target="_blank" rel="noopener noreferrer" aria-label="View Abdullah's Facebook profile">
-                        <img src="icons/facebook.png" alt="Facebook logo" width="50" height="50">
+                    <a class="contact-row" href="https://www.facebook.com/abdullah.ahad.9809672/" target="_blank" rel="noopener noreferrer" aria-label="Open Facebook" data-tooltip="Facebook">
+                        <svg class="contact-icon" viewBox="0 0 24 24" role="img" aria-label="Facebook" focusable="false"><path d="M14 8h3V4h-3c-3 0-5 2-5 5v3H6v4h3v6h4v-6h3l1-4h-4V9c0-.7.3-1 1-1Z"></path></svg>
+                        <svg class="contact-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"></path></svg>
                     </a>
-                    <a href="https://discord.com/users/506444772194648081" class="contact-box" target="_blank" rel="noopener noreferrer" aria-label="Connect with Abdullah on Discord">
-                        <img src="icons/discord.png" alt="Discord logo" width="50" height="50">
+                    <a class="contact-row" href="https://discord.com/users/506444772194648081" target="_blank" rel="noopener noreferrer" aria-label="Open Discord" data-tooltip="Discord">
+                        <svg class="contact-icon" viewBox="0 0 24 24" role="img" aria-label="Discord" focusable="false"><path d="M7.2 7.1a13 13 0 0 1 9.6 0l1.2 2c1.2.2 2.1.7 3 1.4-.8 5.2-3.1 8.2-7 9.1l-.9-1.3-1.1-1.6a11 11 0 0 0 3.2-.8l-.8-.6c-2.7 1.1-5.6 1.1-8.3 0l-.8.6c1.1.5 2.1.7 3.2.8l-2 2.9c-3.9-.9-6.2-3.9-7-9.1.9-.7 1.8-1.2 3-1.4l1.2-2Z"></path><circle cx="9" cy="13" r="1" fill="currentColor" stroke="none"></circle><circle cx="15" cy="13" r="1" fill="currentColor" stroke="none"></circle></svg>
+                        <svg class="contact-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"></path></svg>
                     </a>
-                    <a href="https://github.com/AbdullahAhad40" class="contact-box" target="_blank" rel="noopener noreferrer" aria-label="View Abdullah's GitHub profile">
-                        <img src="icons/github.png" alt="GitHub logo" width="50" height="50">
+                    <a class="contact-row" href="https://github.com/AbdullahAhad40" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub" data-tooltip="GitHub">
+                        <svg class="contact-icon" viewBox="0 0 24 24" role="img" aria-label="GitHub" focusable="false"><path d="M9 19c-4.5 1.4-4.5-2.5-6.3-3m12.6 6v-3.5c0-1 .1-1.5-.5-2.1 3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 19.6 6a5 5 0 0 0-.1-3.6S18.4 2 15.3 4a13 13 0 0 0-6.6 0C5.6 2 4.5 2.4 4.5 2.4A5 5 0 0 0 4.4 6a5.2 5.2 0 0 0-1.4 3.7c0 5.2 3.2 6.4 6.2 6.7-.5.5-.7 1-.5 2.1V22"></path></svg>
+                        <svg class="contact-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"></path></svg>
                     </a>
+                    </div>
                 </div>
             </div>
         </section>
     </main>
-
-    <footer>
-        <p>&copy; 2026 Md. Abdullah. All rights reserved.</p>
-    </footer>
+    <footer class="site-footer"><div class="container footer-bottom"><span>© 2026 Md. Abdullah</span><span>Dhaka, Bangladesh</span></div></footer>
+    <script type="module" src="assets/js/app.js"></script>
 </body>
 </html>
